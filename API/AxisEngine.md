@@ -16,7 +16,7 @@ The AxisEngine Namespace holds the heart of AxisEngine, the object management sy
 
 | Access Modifiers | Name | Description |
 |:-----------------|:-----|:------------|
-|public static|[AxisExtension]()|A collection of extension methods for classes from the Microsoft.Xna.Framework namespace.|
+|public static|[AxisExtensions]()|A collection of extension methods for classes from the Microsoft.Xna.Framework namespace.|
 |public |[Circle]()|Analogous to Monogame's 'Rectance' class. Describes a Circle by position and radius.|
 |public abstract|[Layer]()|Holds a collection of WorldObjects within a World.|
 |public |[LayerEventArgs]()|Even Arguments regarding a Layer.|
